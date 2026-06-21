@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+.omx/
+.agent/
+.codex/
+*.log
+*.tmp
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+public/test-kakao-chat.txt

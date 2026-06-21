@@ -1,0 +1,308 @@
+:root {
+  font-family: "Pretendard", "Noto Sans KR", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #111827;
+  background: #f3f4f6;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: #2563eb;
+  word-break: break-all;
+}
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.layout-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+}
+
+.hero {
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #7c3aed;
+  font-weight: 700;
+}
+
+.hero h1,
+.panel h2,
+.empty-state h2,
+.link-card h3 {
+  margin: 0;
+}
+
+.hero-copy {
+  margin: 12px 0 0;
+  color: #4b5563;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.stat-card {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #eef2ff, #f5f3ff);
+}
+
+.stat-card strong {
+  font-size: 1.5rem;
+}
+
+.panel {
+  padding: 20px;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.notice {
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.input-actions,
+.data-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.chat-input {
+  min-height: 220px;
+  width: 100%;
+  resize: vertical;
+  margin-bottom: 12px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+  padding: 11px 16px;
+  text-decoration: none;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  transform: none;
+}
+
+.button.primary {
+  background: #111827;
+  color: white;
+}
+
+.button.secondary {
+  background: #eef2ff;
+  color: #312e81;
+}
+
+.button.danger {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.button.small {
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+
+.filter-grid,
+.edit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  color: #374151;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  background: white;
+}
+
+.list-panel {
+  display: grid;
+  gap: 16px;
+}
+
+.list-summary {
+  display: grid;
+  gap: 4px;
+  padding: 16px 18px;
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.load-more {
+  justify-self: center;
+  min-width: 220px;
+}
+
+.muted {
+  color: #6b7280;
+}
+
+.link-card {
+  padding: 20px;
+}
+
+.link-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.status-badge {
+  display: inline-flex;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.status-unread {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.status-reading {
+  background: #fffbeb;
+  color: #b45309;
+}
+
+.status-done {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.status-archived {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 8px 12px;
+  margin: 14px 0;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.snippet {
+  margin: 0 0 14px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #f9fafb;
+  color: #374151;
+  white-space: pre-wrap;
+}
+
+details {
+  margin-top: 14px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.occurrence-list {
+  display: grid;
+  gap: 10px;
+  padding-left: 18px;
+}
+
+.occurrence-list p {
+  margin: 4px 0 0;
+  color: #4b5563;
+  white-space: pre-wrap;
+}
+
+.empty-state {
+  padding: 28px;
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 16px;
+  }
+
+  .link-head,
+  .panel-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
